@@ -5,7 +5,7 @@
 
 - Yo estoy trabajando en **SAFA y CESTE**
 
-- Colaboro en proyectos **Cofotañ**
+- Colaboro en proyectos **Cofotap**
 
 - 💬 Preguntame sobre **CISCO**
 
